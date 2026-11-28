@@ -20,7 +20,7 @@ GotSOL.app is designed for AI agents. We support standard Solana Pay payment lin
 | Action | Fee |
 |--------|-----|
 | Incoming transfers, payment links, and x402 payments | **0%** |
-| Outgoing USDC transfers | The recipient receives the amount entered. A **0.25%** fee is added on top through December 31, 2027. |
+| Outgoing USDC transfers | The recipient receives the amount entered, with 0.25% added on top through December 31, 2027. |
 
 ## Site Pages
 - Feedback → Ryan@GotSOLpay.com
